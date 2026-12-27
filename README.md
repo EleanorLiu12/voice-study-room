@@ -2,8 +2,8 @@
 
 Answer questions out loud, get feedback from Claude, keep every record.
 
-**New subject:** edit `study.js` only.
+**New subject:** tell your AI "rewrite `study.js` for *subject*".
 
-**Run:** publish the folder as a claude.ai artifact with the capabilities `sample`, `dictation`, `speech`, `tts`, `db`, `user`. Outside claude.ai the page opens, but feedback and saving do not work.
+**Run:** publish the folder as a claude.ai artifact with `sample`, `dictation`, `speech`, `tts`, `db`, `user`. Feedback and saving only work there.
 
 Code: MIT. Paintings: Van Gogh, public domain.
